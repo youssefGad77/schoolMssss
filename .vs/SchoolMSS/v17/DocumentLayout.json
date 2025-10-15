@@ -1,0 +1,377 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|c:\\users\\yousef.mohamed\\desktop\\schoolmss\\schoolmss\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|solutionrelative:schoolmss\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|c:\\users\\yousef.mohamed\\desktop\\schoolmss\\schoolmss\\repo\\teacherrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|solutionrelative:schoolmss\\repo\\teacherrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|c:\\users\\yousef.mohamed\\desktop\\schoolmss\\schoolmss\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|solutionrelative:schoolmss\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|c:\\users\\yousef.mohamed\\desktop\\schoolmss\\schoolmss\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|solutionrelative:schoolmss\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|c:\\users\\yousef.mohamed\\desktop\\schoolmss\\schoolmss\\repo\\irepo\\iteacherrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|solutionrelative:schoolmss\\repo\\irepo\\iteacherrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|c:\\users\\yousef.mohamed\\desktop\\schoolmss\\schoolmss\\repo\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|solutionrelative:schoolmss\\repo\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|c:\\users\\yousef.mohamed\\desktop\\schoolmss\\schoolmss\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|solutionrelative:schoolmss\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|c:\\users\\yousef.mohamed\\desktop\\schoolmss\\schoolmss\\models\\dtos\\teacher_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|solutionrelative:schoolmss\\models\\dtos\\teacher_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|c:\\users\\yousef.mohamed\\desktop\\schoolmss\\schoolmss\\repo\\irepo\\istudentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|solutionrelative:schoolmss\\repo\\irepo\\istudentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|c:\\users\\yousef.mohamed\\desktop\\schoolmss\\schoolmss\\models\\dtos\\student_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|solutionrelative:schoolmss\\models\\dtos\\student_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|c:\\users\\yousef.mohamed\\desktop\\schoolmss\\schoolmss\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|solutionrelative:schoolmss\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|c:\\users\\yousef.mohamed\\desktop\\schoolmss\\schoolmss\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|solutionrelative:schoolmss\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|c:\\users\\yousef.mohamed\\desktop\\schoolmss\\schoolmss\\repo\\genericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|solutionrelative:schoolmss\\repo\\genericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|c:\\users\\yousef.mohamed\\desktop\\schoolmss\\schoolmss\\repo\\irepo\\igenericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|solutionrelative:schoolmss\\repo\\irepo\\igenericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|c:\\users\\yousef.mohamed\\desktop\\schoolmss\\schoolmss\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|solutionrelative:schoolmss\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|c:\\users\\yousef.mohamed\\desktop\\schoolmss\\schoolmss\\models\\dtos\\profile_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|solutionrelative:schoolmss\\models\\dtos\\profile_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|c:\\users\\yousef.mohamed\\desktop\\schoolmss\\schoolmss\\models\\studentprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|solutionrelative:schoolmss\\models\\studentprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|c:\\users\\yousef.mohamed\\desktop\\schoolmss\\schoolmss\\models\\dtos\\subject_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|solutionrelative:schoolmss\\models\\dtos\\subject_dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|c:\\users\\yousef.mohamed\\desktop\\schoolmss\\schoolmss\\models\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|solutionrelative:schoolmss\\models\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|c:\\users\\yousef.mohamed\\desktop\\schoolmss\\schoolmss\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{116D32C0-93CA-4439-8F2A-3EA62C82C60B}|SchoolMSS\\SchoolMSS.csproj|solutionrelative:schoolmss\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Migrations\\20251015063612_CreateModels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SchoolMSS\\Migrations\\20251015063612_CreateModels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TeacherController.cs",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Controllers\\TeacherController.cs",
+              "RelativeDocumentMoniker": "SchoolMSS\\Controllers\\TeacherController.cs",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Controllers\\TeacherController.cs",
+              "RelativeToolTip": "SchoolMSS\\Controllers\\TeacherController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwC8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T11:54:26.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TeacherRepo.cs",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Repo\\TeacherRepo.cs",
+              "RelativeDocumentMoniker": "SchoolMSS\\Repo\\TeacherRepo.cs",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Repo\\TeacherRepo.cs",
+              "RelativeToolTip": "SchoolMSS\\Repo\\TeacherRepo.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T11:51:25.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ITeacherRepo.cs",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Repo\\IRepo\\ITeacherRepo.cs",
+              "RelativeDocumentMoniker": "SchoolMSS\\Repo\\IRepo\\ITeacherRepo.cs",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Repo\\IRepo\\ITeacherRepo.cs",
+              "RelativeToolTip": "SchoolMSS\\Repo\\IRepo\\ITeacherRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T11:50:26.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Teacher_DTO.cs",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Models\\DTOs\\Teacher_DTO.cs",
+              "RelativeDocumentMoniker": "SchoolMSS\\Models\\DTOs\\Teacher_DTO.cs",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Models\\DTOs\\Teacher_DTO.cs",
+              "RelativeToolTip": "SchoolMSS\\Models\\DTOs\\Teacher_DTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T11:48:57.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentRepo.cs",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Repo\\StudentRepo.cs",
+              "RelativeDocumentMoniker": "SchoolMSS\\Repo\\StudentRepo.cs",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Repo\\StudentRepo.cs",
+              "RelativeToolTip": "SchoolMSS\\Repo\\StudentRepo.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T08:34:56.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "SchoolMSS\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "SchoolMSS\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAowIgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T07:08:29.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Models\\Teacher.cs",
+              "RelativeDocumentMoniker": "SchoolMSS\\Models\\Teacher.cs",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Models\\Teacher.cs",
+              "RelativeToolTip": "SchoolMSS\\Models\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T06:07:47.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Program.cs",
+              "RelativeDocumentMoniker": "SchoolMSS\\Program.cs",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Program.cs",
+              "RelativeToolTip": "SchoolMSS\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAQwBcAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T06:33:44.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IStudentRepo.cs",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Repo\\IRepo\\IStudentRepo.cs",
+              "RelativeDocumentMoniker": "SchoolMSS\\Repo\\IRepo\\IStudentRepo.cs",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Repo\\IRepo\\IStudentRepo.cs",
+              "RelativeToolTip": "SchoolMSS\\Repo\\IRepo\\IStudentRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T08:32:15.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "SchoolMSS\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Models\\Student.cs",
+              "RelativeToolTip": "SchoolMSS\\Models\\Student.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T06:07:16.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Models\\Subject.cs",
+              "RelativeDocumentMoniker": "SchoolMSS\\Models\\Subject.cs",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Models\\Subject.cs",
+              "RelativeToolTip": "SchoolMSS\\Models\\Subject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T06:08:06.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GenericRepo.cs",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Repo\\GenericRepo.cs",
+              "RelativeDocumentMoniker": "SchoolMSS\\Repo\\GenericRepo.cs",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Repo\\GenericRepo.cs",
+              "RelativeToolTip": "SchoolMSS\\Repo\\GenericRepo.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T06:40:08.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IGenericRepo.cs",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Repo\\IRepo\\IGenericRepo.cs",
+              "RelativeDocumentMoniker": "SchoolMSS\\Repo\\IRepo\\IGenericRepo.cs",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Repo\\IRepo\\IGenericRepo.cs",
+              "RelativeToolTip": "SchoolMSS\\Repo\\IRepo\\IGenericRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T06:39:04.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Student_DTO.cs",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Models\\DTOs\\Student_DTO.cs",
+              "RelativeDocumentMoniker": "SchoolMSS\\Models\\DTOs\\Student_DTO.cs",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Models\\DTOs\\Student_DTO.cs",
+              "RelativeToolTip": "SchoolMSS\\Models\\DTOs\\Student_DTO.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T06:48:54.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Class.cs",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Models\\Class.cs",
+              "RelativeDocumentMoniker": "SchoolMSS\\Models\\Class.cs",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Models\\Class.cs",
+              "RelativeToolTip": "SchoolMSS\\Models\\Class.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T06:07:58.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Profile_DTO.cs",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Models\\DTOs\\Profile_DTO.cs",
+              "RelativeDocumentMoniker": "SchoolMSS\\Models\\DTOs\\Profile_DTO.cs",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Models\\DTOs\\Profile_DTO.cs",
+              "RelativeToolTip": "SchoolMSS\\Models\\DTOs\\Profile_DTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T06:56:14.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StudentProfile.cs",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Models\\StudentProfile.cs",
+              "RelativeDocumentMoniker": "SchoolMSS\\Models\\StudentProfile.cs",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Models\\StudentProfile.cs",
+              "RelativeToolTip": "SchoolMSS\\Models\\StudentProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T06:07:39.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Subject_DTO.cs",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Models\\DTOs\\Subject_DTO.cs",
+              "RelativeDocumentMoniker": "SchoolMSS\\Models\\DTOs\\Subject_DTO.cs",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Models\\DTOs\\Subject_DTO.cs",
+              "RelativeToolTip": "SchoolMSS\\Models\\DTOs\\Subject_DTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T07:01:19.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Models\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SchoolMSS\\Models\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Models\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "SchoolMSS\\Models\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T06:23:07.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\appsettings.json",
+              "RelativeDocumentMoniker": "SchoolMSS\\appsettings.json",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\appsettings.json",
+              "RelativeToolTip": "SchoolMSS\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-15T06:31:49.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20251015063612_CreateModels.cs",
+              "DocumentMoniker": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Migrations\\20251015063612_CreateModels.cs",
+              "RelativeDocumentMoniker": "SchoolMSS\\Migrations\\20251015063612_CreateModels.cs",
+              "ToolTip": "C:\\Users\\yousef.mohamed\\Desktop\\SchoolMSS\\SchoolMSS\\Migrations\\20251015063612_CreateModels.cs",
+              "RelativeToolTip": "SchoolMSS\\Migrations\\20251015063612_CreateModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T06:36:12.756Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
